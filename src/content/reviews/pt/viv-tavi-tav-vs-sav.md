@@ -52,5 +52,5 @@ opinion: |-
   O estudo estabelece maior carga coronária periprocedimento e menor expansão na cintura com TAV-in-SAV, numa coorte selecionada de um centro. Ele não estabelece sobrevida equivalente. Também não estabelece que o tipo da primeira válvula determine o risco coronário independentemente da altura coronária e da posição dos folhetos. Eu mudaria essa leitura com uma coorte multicêntrica pareada pelo intervalo, com altura coronária na TC pré-implante e eco completo após 3 anos.
 cover: "/images/avaliacoes/viv-tavi-tav-vs-sav/slide_01.png"
 tags: [tavi-valvar, redo-tavi, obstrucao-coronaria, fisiologia-imagem]
-draft: true
+draft: false
 ---
