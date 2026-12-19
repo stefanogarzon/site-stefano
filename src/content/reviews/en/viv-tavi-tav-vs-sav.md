@@ -52,5 +52,5 @@ opinion: |-
   The study establishes a higher periprocedural coronary burden and lower waist expansion with TAV-in-SAV, in a selected single-centre cohort. It does not establish equal survival. Nor does it establish that first-valve type drives coronary risk independent of coronary height and leaflet position. I would revise this reading with a multicentre cohort matched on interval, with pre-implant CT coronary height and complete echo beyond 3 years.
 cover: "/images/avaliacoes/viv-tavi-tav-vs-sav/slide_01.png"
 tags: [tavi-valvar, redo-tavi, obstrucao-coronaria, fisiologia-imagem]
-draft: true
+draft: false
 ---
